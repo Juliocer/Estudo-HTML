@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeiro documento</title>
+    <style> 
+        table{
+            box-shadow: 10px 8px 6px 2px rgba(0,0,0,0.25);
+            -webkit-box-shadow: 10px 8px 6px 2px rgba(0,0,0,0.25);
+            -moz-box-shadow: 10px 8px 6px 2px rgba(0,0,0,0.25);
+        }
+        table thead th{
+            background-color: black;
+            color: #f1f1f1;
+        }
+        table tbody tr:nth-child(even) td{
+            background-color: #f1f1f1;
+        }
+        table tbody tr:hover td{
+            background-color: #e9e9e9;
+            cursor: pointer;
+        }   
+        table tfoot td{
+            background-color: lightgray;
+        }
+    </style>
+</head>
+<body>
+    Ir para segunda Tela
+    <a type="button" href="./segundaTela.html">Segunda tela</a>
+    <br>
+    <hr>
+    <br>
+    <!-- Lista: strong, b, i, u, p, mark, sup, blockquote, hr
+        <strong></strong> negrito
+        <b></b> negrito
+        <i></i> italico 
+        <u></u> 
+        <p id="inicio" >O Lorem Ipsum é um texto modelo da indústria tipográfica e de impressão.</p>
+        <p><mark>Júlio César Santos Franco </mark><sup> jcsf</sup></p>
+        <blockquote><u>Júlio </u><sub> jcsf</sub></blockquote>
+        <hr> Linha 
+    
+    <ol>     
+        <li>Júlio</li>
+        <li>César</li>
+        <li>Santos</li>
+        <li>Franco</li>
+    </ol>
+    <ul>
+        <li>Júlio</li>
+        <li>César</li>
+        <li>Santos</li>
+        <li>Franco</li>
+    </ul>
+    <h2>Link + lista</h2>
+    <small><a href="#inicio">Voltar</a></small>
+    <ol>
+        <a href="./segundaTela.html">Ir para a <strong>segunda tela</strong></a>
+    </ol>
+    -->
+    <br>
+    <hr>
+    <br>
+    <!-- Formulario: action, method, target, autocomplete, onsubmit
+        action="" para onde vai ser enviado os dados.
+        method="" metodo de ser enviado as informação.
+        target="" se vc tiver alguma link para abrir target="_blank" e ele abre em outra aba não na mesma aba que o seu seti esta. 
+        autocomplete="on" ele preenche os campos do formulario automaticamente se vc salvo a senha no navegador ele preenche automaticamente. 
+        onsubmit="alert('Enviei o formulario');" e para vc colocar uma função no forme assim que vc preencher o formulario e enviar
+        
+    <form name="signup" onsubmit="alert('Enviei o formulario');" autocomplete="on" method="GET" target="_blank" action="#">
+        Nome: <input type="text" name="name"> <br>
+        Idade: <input type="age" name="age"> <br>
+        Senha: <input type="password" name="password"> <br>
+        <button type="submit">Enviar</button> 
+        <button type="reset">Limpar</button>
+    </form>
+
+    -->
+    <br>
+    <hr>
+    <br>
+    <!-- Tipos de input
+    <form action="" method="post">
+        <label for="">Text: </label><input type="text"> <br>
+        <label for="">Number: </label><input type="number" min="0" max="100" step="5"> <br>
+        <label for="">Range: </label><input type="range" min="0" max="100"> <br>
+        <label for="">Color: </label><input type="color" > <br>
+        <label for="">E-mail: </label><input type="email" > <br>
+        <label for="">Url: </label><input type="url" > <br>
+        <label for="">Date: </label><input type="date" > <br>
+        <label for="">Week: </label><input type="week" > <br> 
+        <label for="">Month: </label><input type="month" > <br>
+        <label for="">Checkbox: </label><input type="checkbox" name="opcional[]" value="queijo"><input type="checkbox" name="opcional[]" value="farinha" /> pode seleciona mas de um valor <br>
+        <label for="">Radio: </label><input type="radio" name="aceita[]" value="sim" ><input type="radio" name="aceita[]" value="nao"> um ou outro, so pode selecionar um valor <br>
+        <label for="">Hidden: </label><input type="hidden" > uma area em branco <br>
+        <label for="">File: </label><input type="file" multiple> <br>
+        <label for="">Search: </label><input type="search" > campo de busca <br>
+        <label for="">Button: </label><input type="button" value="Enviar"> <br>
+    </form>
+    <form action="">
+        <h1 contenteditable >Novos atributos</h1>
+        <fieldset disabled>
+            <legend>Dodos pessoais</legend>
+            <label for="">
+                Name:
+                <input type="text" id="name" name="name" autofocus required>
+            </label>
+            <label for="">
+                E-mail:
+                <input type="email" id="email" name="email" placeholder="Digite seu e-mail">
+            </label><br>
+        </fieldset>
+        <fieldset>
+            <legend>Fale sobre voçê</legend>
+            <textarea name="" id="" minlength="10" maxlength="15">
+            </textarea>
+        </fieldset>
+        <button type="submit">Envie</button>
+    </form>
+    -->
+    <br>
+    <hr>
+    <br>
+    <!-- Formulario: select, textarea, button
+    fala sobre o select e textarea
+
+    <form action="" method="get">
+        <label for="">Nome:</label><input type="text"> <br>
+        <label for="">Idade:</label><input type="age"> <br>
+        <label for="">Cargo</label>
+        <select name="role" id="" >
+            <option value="front-end">Front-end</option>
+            <option value="back-end">Back-end</option>
+        </select><br>
+        <label for="">Assunto:</label><input type="text"> <br>
+        <label for="">Mensagem:</label><textarea name="" id=""></textarea><br>
+        <button type="submit">Enviar</button>
+    </form>
+    -->
+    <br>
+    <hr>
+    <br>
+    <!-- formulario 
+    <form action="">
+        <fieldset>
+            <legend>Contato Pessoais</legend>
+            <label for="">Nome: </label><input type="text">
+            <label for="">Idade: </label><input type="number" name="" id="">
+        </fieldset>
+    </form>
+    -->
+    <br>
+    <hr>
+    <br>
+    <!-- Video
+    controls e todo o controle para rodar o video e essencial para rodar o video
+    autoplay e para asim que abrir a pasta que tem o video ele já inicie o video
+    source src="" e o diretorio do video
+
+        <video controls autoplay>
+            <source src="">
+        </video>
+    
+
+        <H1>Tag Video</H1>
+        <video controls autoplay height="250" width="400">
+            <source src="" />
+        </video>
+    -->
+    <br>
+    <hr>
+    <br>
+    <!-- Iframe
+        Vc conseque abrir outros saites dentro do seu site usando iframe.
+        <iframe src="https://www.google.com/maps" frameborder="0">
+        </iframe>
+    -->
+    <br>
+    <hr>
+    <br>
+    <!-- Cores
+        <h1>Cores</h1>
+        RGB: Vermelho, Verde e Azul (Red, Green, Blue)
+        HEX: Vermelho, Verde e Azul mas descritos em Hexadecimal
+            Hexadecimal
+            10 -> A, 11 -> B, 12 -> C, 13 -> D, 14 -> E, 15 -> F
+                #RRGGBB -> #FF0000 -> 255 0 0
+
+        HSL: Matiz(Hue), Saturação(Saturation) e Iluminação(Lighten). A matriz tem os valores onde 0 é vermelho, 120 verde, 240 azul.
+        RGBA: Mesmo que RGB, porém adicionado canal Alpha (Transparência)
+        HSLA: Mesmo que HSL, porém adicionado canal Alpha (Transparência)
+    -->
+    <br>
+    <hr>
+    <br>
+    <!--Teg de midia: img, audio, video 
+            <img src="" />
+                title = quando vc colocar o mause em cima da imagem vai aparecer o titulo que vc colocou 
+                alt = e para pessoas com deficiencia 
+                
+                <img width="300" src="./img/nave.png" title="Imagen de uma nave" alt="Imagem de uma nave">
+            
+            <audio src="" />
+                controls = e para aparecer os comandos de controle do audio o play e volume.
+                
+                <audio controls autoplay src="./audio/Audio.ogg" ></audio>
+
+            <video src="" />
+                controls = e para aparecer os comandos de controle do audio o play e volume.
+                
+                E para colocar legenda no video 
+                    <track src="./video/legenda/legenda.vtt" kind="captions" srclang="pt-br" />
+                            src e a pasta com a legenda por escrito
+                            kind="captions" e só para declara que e uma legenda
+                            srclang="pt-br" e para informa o pais da legenda
+            
+                            <video controls src="./video/Video1.mp4">
+                                <track src="./video/legenda/legenda.vtt" kind="captions" srclang="pt-br" />
+                            </video>
+
+            <iframe src="" />
+                e para abrir um saite dentro do seu saite
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248902.31270276435!2d-38.58501043340302!3d-12.901378699567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x716112050422ebd%3A0xf71c84369573db9d!2sSalvador%2C%20BA!5e0!3m2!1spt-BR!2sbr!4v1750398862068!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    -->
+    <br>
+    <hr>
+    <br>
+    <!--Tabela
+    table - abrindo uma tabela 
+    tr - Linha
+    td - Coluna
+    th - Cabeçalho 
+        Separar conteudo da tabela
+    thead - Cabeçalho
+    tbody - Parte pricipal da tabela
+    tfoot - Roda pé da tabela
+    -------------------------------------------
+    border="1" = coloca uma borda na tag table e tr.
+    width="150" = largura da tabela.
+    cellspacing="5" = da um espasamento entre a tag tabela e tr.
+    cellpadding="5" = da um espaçamento entre a tag tr e td.
+    align="center = alinha a tabela no centro da tela.
+    colspan - ele mescla duas colunas e junta duas coluna. 
+    rowspan - ele mescla linhas 
+
+    Summary e uma texto resumindo o conteudo da tabela.
+        summary="Esta tabela e referente a idade e nome do usuario"
+    
+
+    <table >
+        <tr>
+            <td></td>
+        </tr>
+    </table>
+
+    <table border="1" summary="Esta tabela e referente a idade e nome do usuario" width="150" cellspacing="5" cellpadding="5" align="center">
+        <tr>
+            <td>Nome </td>
+            <td>Idade </td>
+        </tr>
+        <tr>
+            <td>Júlio</td>
+            <td>23</td>
+        </tr>
+    </table>
+
+    <table  width="250" cellspacing="0" cellpadding="5" align="center">
+        <caption>Tabela</caption>
+        <thead>
+            <tr>
+                <th colspan="2">Minha Coluna</th>
+            </tr>
+            <tr>
+                <th>Nome </th>
+                <th>Idade </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Júlio</td>
+                <td>23</td>
+            </tr>
+            <tr>
+                <td>César</td>
+                <td>24</td>
+            </tr>
+            <tr>
+                <td>Santos</td>
+                <td>25</td>
+            </tr>
+            <tr>
+                <td>Franco</td>
+                <td>26</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td>Total</td>
+                <td>6</td>
+            </tr>
+        </tfoot>
+    </table>
+    -->
+    <br>
+    <hr>
+    <br>
+    <!-- header, main, footer, nav...
+    header -> Cabeçalho do site.
+    main -> Parte principal do site, onde fica o conteúdo principal.
+    footer -> Rodapé do site, geralmente com informações de contato, direitos autorais, etc.
+    nav -> Área destinada à navegação do site, onde ficam os menus e links principais.
+
+    -------------------------------------
+    section -> Serve para agrupar seções de conteúdo relacionadas dentro do site.
+    aside -> Conteúdo complementar ou secundário, que não está diretamente ligado ao assunto principal.
+    blockquote -> Usado para destacar uma citação que não faz parte do conteúdo principal.
+    cite="#" -> Atributo para colocar a referência ou link da fonte da citação dentro do blockquote.
+    q -> Envolve o texto entre aspas automaticamente, indicando uma citação curta.
+    time -> Indica ao navegador a data ou hora relacionada ao conteúdo, deixando explícito quando o texto foi escrito.
+    address -> Usado para informar um endereço (ex: endereço físico ou de contato).
+
+    ----------------------------------------
+    <header>
+        <nav>
+            <ul>
+                <li>Item1</li>
+                <li>Item2</li>
+                <li>Item3</li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article>
+            <h1>Descoberta de vida em outro planeta</h1>
+            <p>Artigo publicado em <time pubdate>21/01/2022 19:00</time></p>
+            <p>sd\vjsvksvbklbvksbdfvlbskfdbv</p>
+            <p>sdhbvfs,lwbvf,hskdbvj,<q>sdbvhdsbvhkjsdbvhdsbvjshdvbsjhvb</q></p>
+            <blockquote cite="#">
+                Estrela marta e uma estrala bem mas venha que o nosso sol
+            </blockquote>
+            <p>vabv\,DVJ,HSDAVBFSAVHSBDHVBASDVBDSVBASVNBSDBVDSB</p>
+        </article>
+    </main>
+    <footer>
+        <address></address>
+    </footer>
+    -->
+    <br>
+    <hr>
+    <br>
+    <!-- figure, picture...
+    figure -> Agrupa conteúdo de mídia e sua legenda.
+    figcaption -> Adiciona uma legenda ou descrição ao conteúdo dentro do <figure>.
+    img -> Insere uma imagem na página.
+
+    picture ->  Permite usar múltiplas fontes de imagem, escolhidas conforme a tela.
+    source -> 	Define condições (como tamanho da tela) para exibir uma imagem alternativa.
+    srcset -> 	Informa o caminho da imagem alternativa a ser exibida.
+    media -> 	Define a condição para usar o srcset.
+
+    <figure>
+        <img width="250" src="./img/nave.png" alt="">
+        <figcaption>Descrição de uma nave </figcaption>
+    </figure>
+    
+    <picture>
+        <source srcset="./img/nave_considero_realista.jpg" media="(min-width: 500px)">
+        <img width="250" src="./img/nave.png" alt="">
+    </picture>
+            
+        No picture:
+            Se a tela tiver menos de 500px, a imagem nave.png será exibida.
+            Se a tela tiver 500px ou mais, será exibida a imagem nave_considero_realista.jpg.
+
+    
+    -->
+    <br>
+    <hr>
+    <br>
+    <!-- Combo box e Data Liste
+        
+    Combo box
+    <select name="browsers">
+        <option value="">Selecione um navegador</option>
+        <option value="">Chrome</option>
+        <option value="">Firefox</option>
+        <option value="">Edge</option>
+        <option value="">Safari</option>
+        <option value="">Opera</option>
+    </select>
+    
+    <hr>
+    
+    Data Liste
+    <input list="browsers" type="search" name="search" />
+    <datalist id="browsers">
+        <option value="Chrome">Chrome</option>
+        <option value="Firefox">Firefox</option>
+        <option value="Edge">Edge</option>
+        <option value="Safari">Safari</option>
+        <option value="Opera">Opera</option>
+    </datalist>
+    -->
+    <br>
+    <hr>
+    <br>
+    <!-- Tags semântico kbd, code, pre
+    Tags monospace:
+        kbd -> representa o que o usuário deve digitar no teclado.
+        code -> indica um trecho de código dentro de um texto.
+        pre -> exibe texto pré-formatado, preservando espaços e quebras de linha.
+
+    Mesmo que pareçam iguais visualmente, essas tags são importantes porque:
+        Dão significado semântico ao conteúdo (ajudam navegadores e leitores de tela a entenderem melhor).
+        Melhoram a acessibilidade para pessoas com deficiência.
+        Permitem personalização com CSS para destacar melhor o conteúdo.
+        Deixam o código HTML mais organizado e profissional.
+    
+        <p>Para copiar esta informação, pressione <kbd>CTRL</kbd> + <kbd>C</kbd> </p>
+        <p>Para trocar o fundo de um elemento, utitlize o comando <code>background-color</code></p>
+        <pre>
+            code{
+                background-color: #f1f1f1;
+                color: red;
+            }
+        </pre> 
+    -->
+    <br>
+    <hr>
+    <br>
+    <!-- Tag boa do caraio details
+    A tag <details> em HTML é usada para criar um elemento expansível, ou seja, uma área que o usuário pode abrir e fechar para ver mais informações — como uma caixa de "Mostrar mais" ou "Ver detalhes".
+    
+    <details>: cria a área dobrável (interativa).
+    <summary>: define o título clicável. Se não for usado, o conteúdo ainda é ocultável, mas sem título visível.
+        
+        <details>
+            <summary>Como troco a cor de fundo de um elemento no HMTL</summary>
+            <p>Para executar esta ação, utilize comando <code>background-color no CSS.</code></p>
+        </details>
+    -->
+    <br>
+    <hr>
+    <br>
+    <!-- meter, progress
+
+    <meter> mede algo já existente. <progress> mostra uma tarefa que ainda está sendo feita.
+
+    meter -> Medidor de valor
+        Mostra uma medição estática.
+        O valor é conhecido e fixo no momento.
+        Útil para representar uma nota, nível, volume, etc.
+        Não muda com o tempo, a não ser que o sistema atualize.
+    progress -> Indicador de progresso 
+        Mostra o progresso de uma ação em andamento.
+        Representa uma tarefa que está carregando ou sendo processada.
+        O valor muda com o tempo conforme a tarefa avança.
+        Muito usado em barra de carregamento.
+    
+    <meter value="90" max="100"></meter>
+    <progress id="progress" max="100" min="0" value="0"></progress>
+    
+    <script>
+        var progress = document.getElementById('progress')
+        const interval = setInterval(() => {
+            progress.value += 10;
+            if (progress.value >= 100){
+                alert("Valor chego a 100");
+                clearInterval(interval);
+            }   
+        }, 1000);
+    </script>
+    -->
+    <br>
+    <hr>
+    <br>
+    <!-- Pesquisa de palavras com javaScript usando a tag mark
+    Este código implementa uma busca em tempo real dentro de um parágrafo. À medida que o usuário digita no campo de texto, o JavaScript captura o valor e procura esse termo no conteúdo do parágrafo. Quando encontra, ele destaca automaticamente todas as ocorrências usando a tag <mark>, que aplica um fundo amarelo ao texto. Isso é feito por meio de uma expressão regular que localiza as palavras digitadas e substitui por uma versão destacada no HTML do parágrafo.
+    
+    <input type="text" id="busca"><br>
+    <p id="descricao">É um facto estabelecido de que um leitor é distraído pelo conteúdo legível de uma página quando analisa a sua mancha gráfica. Logo, o uso de Lorem Ipsum leva a uma distribuição mais ou menos normal de letras, ao contrário do uso de "Conteúdo aqui, conteúdo aqui", tornando-o texto legível.</p>
+    <script>
+        var searchField = document.getElementById('busca');
+        var descriptionObject = document.getElementById('descricao');
+        var textToSearch = descriptionObject.innerHTML;
+        
+        function realizaBusca(busca){
+            const regex = new RegExp(`(${busca})(?!(.(?!<mark))*</mark>)+`, 'ig');
+            const ocurrences = textToSearch.match(regex);
+            descriptionObject.innerHTML = textToSearch.replace(regex, `<mark>${busca}</mark>`);
+        }
+        
+        searchField.addEventListener('keyup', (e) => realizaBusca(e.target.value));
+        
+    </script>
+    -->
+    <br>
+    <hr>
+    <br>
+    <!--Tag Canvas
+    Esta tag e muito interesante. 
+    A tag <canvas> em HTML é usada para desenhar gráficos, animações, jogos, ou visualizações interativas diretamente na página web, usando JavaScript.
+
+        <canvas id="myCanvas" width="200" height="100" style="border: 1px solid #000;"></canvas>
+        <script>
+            var c = document.getElementById("myCanvas");
+            var ctx = c.getContext("2d");
+            ctx.moveTo(0, 0);
+            ctx.lineTo(200, 100);
+            ctx.stroke();
+        </script>
+
+        <hr>
+
+        <canvas id="myCanvas1" width="200" height="100" style="border: 1px solid #000;"></canvas>
+        <script>
+            var c = document.getElementById("myCanvas1");
+            var ctx = c.getContext("2d");
+            ctx.beginPath();
+            ctx.arc(95, 50, 40, 0, 2 * Math.PI);
+            ctx.stroke();
+        </script>
+    -->
+    <br>
+    <hr>
+    <br>
+    <!--
+    -->
+
+    
+
+</body>
+</html>
